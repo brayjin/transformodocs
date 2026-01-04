@@ -1,0 +1,27 @@
+{
+  "name": "transformodocs",
+  "version": "1.0.0",
+  "description": "Machine-Readable Document Management System",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "functions"
+  ],
+  "scripts": {
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && npm run dev",
+    "functions": "cd functions && npm run serve",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../functions && npm install",
+    "build:frontend": "cd frontend && npm run build",
+    "build:functions": "cd functions && npm run build"
+  },
+  "keywords": [
+    "document-management",
+    "ocr",
+    "firebase",
+    "machine-readable"
+  ],
+  "author": "TransformoDocs Team",
+  "license": "MIT"
+}
